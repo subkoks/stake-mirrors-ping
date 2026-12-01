@@ -92,5 +92,13 @@
   "repository": {
     "type": "git",
     "url": "https://github.com/subkoks/stake-mirrors-ping"
+  },
+  "overrides": {
+    "app-builder-lib": {
+      "minimatch@^10.2.5": "11.0.10"
+    },
+    "@electron/universal": {
+      "minimatch@^9.0.3": "11.0.10"
+    }
   }
 }
